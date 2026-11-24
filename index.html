@@ -7,20 +7,16 @@
   <meta name="description" content="Generate unlimited mazes online — free, no signup. Choose size, difficulty, and shape. Export as PNG, print, or solve instantly.">
   <meta name="keywords" content="maze generator, labyrinth, online maze, printable maze, maze solver, free tool">
   <meta name="author" content="MazeGenerator.com">
-
   <!-- Open Graph -->
   <meta property="og:title" content="Maze Generator — Free Online Maze Generator">
   <meta property="og:description" content="Generate unlimited mazes online — free, no signup. Choose size, difficulty, and shape. Export as PNG, print, or solve instantly.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://maze-creator.com">
   <meta property="og:site_name" content="MazeGenerator.com">
-
   <!-- Canonical -->
   <link rel="canonical" href="https://maze-creator.com/">
-
   <!-- Google AdSense - insérer le code ici -->
   <!-- <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-XXXXXXXXXXXXXXX" crossorigin="anonymous"></script> -->
-
   <link rel="stylesheet" href="/css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
 </head>
@@ -44,21 +40,18 @@
       </nav>
     </div>
   </header>
-
   <!-- Main -->
   <main>
     <section class="hero fade-in">
       <h1 data-i18n="hero-title">Maze Generator</h1>
       <p data-i18n="hero-subtitle">Create, explore and solve infinite mazes — right in your browser.</p>
     </section>
-
     <!-- Generator Card -->
     <div class="card fade-in" style="animation-delay: 0.1s;">
       <div class="card-header">
         <h2 data-i18n="gen-title">Generator</h2>
         <p data-i18n="gen-subtitle">Maze settings</p>
       </div>
-
       <!-- Controls -->
       <div class="controls-grid">
         <div class="form-group">
@@ -66,7 +59,6 @@
           <input type="range" id="maze-size" min="5" max="50" value="15">
           <span class="range-value" id="size-value">15</span>
         </div>
-
         <div class="form-group">
           <label data-i18n="gen-label-difficulty">Difficulty</label>
           <select id="maze-difficulty">
@@ -75,7 +67,6 @@
             <option value="hard" data-i18n="gen-hard">Hard</option>
           </select>
         </div>
-
         <div class="form-group">
           <label data-i18n="gen-label-shape">Shape</label>
           <select id="maze-shape">
@@ -84,19 +75,16 @@
           </select>
         </div>
       </div>
-
       <div class="checkbox-group">
         <input type="checkbox" id="show-solution">
         <label for="show-solution" data-i18n="gen-label-solution">Show solution</label>
       </div>
-
       <div class="btn-group">
         <button class="btn btn-primary" id="btn-generate" data-i18n="gen-btn-generate">Generate</button>
         <button class="btn btn-secondary" id="btn-export" data-i18n="gen-btn-export">Export PNG</button>
         <button class="btn btn-danger" id="btn-reset" data-i18n="gen-btn-reset">Reset</button>
       </div>
     </div>
-
     <!-- Maze Display -->
     <div class="card fade-in" style="animation-delay: 0.2s; margin-top: 1.5rem;">
       <div class="maze-container" id="maze-container">
@@ -110,14 +98,12 @@
         </div>
       </div>
     </div>
-
     <!-- Ad Placeholder -->
     <div class="ad-placeholder">
       <!-- Google AdSense - insérer le code ici -->
       <span data-i18n="ad-label">Advertisement</span>
     </div>
   </main>
-
   <!-- Footer -->
   <footer>
     <div class="footer-inner">
@@ -135,13 +121,6 @@
           <ul>
             <li><a href="/legal/privacy.html" data-i18n="footer-legal-privacy">Privacy Policy</a></li>
             <li><a href="/legal/terms.html" data-i18n="footer-legal-terms">Terms of Service</a></li>
-            <li><a href="/legal/contact.html" data-i18n="footer-legal-contact">Contact</a></li>
-          </ul>
-        </div>
-        <!-- Cross-links SEO -->
-        <div class="cross-links">
-          <strong data-i18n="footer-cross-title">🇬🇧 Free Online Tools:</strong>
-          <a href="https://pseudo-generator.com">Pseudo Generator</a> •
           <a href="https://maze-creator.com">Maze Generator</a> •
           <a href="https://deadline-calculator.com">Deadline Calculator</a> •
           <a href="https://tap-tempo.net">BPM Counter</a>
@@ -152,7 +131,6 @@
       </div>
     </div>
   </footer>
-
   <!-- Scripts -->
   <script src="/js/translator.js"></script>
   <script src="/js/maze-generator.js"></script>
@@ -170,46 +148,37 @@
       const btnGenerate = document.getElementById('btn-generate');
       const btnExport = document.getElementById('btn-export');
       const btnReset = document.getElementById('btn-reset');
-
       let maze = null;
-
       // Size slider update
       sizeInput.addEventListener('input', () => {
         sizeValue.textContent = sizeInput.value;
       });
-
       // Generate maze
       btnGenerate.addEventListener('click', () => {
         const size = parseInt(sizeInput.value);
         const diff = diffSelect.value;
         const showSol = showSolution.checked;
-
         // Show generating indicator
         placeholder.style.display = 'none';
         canvas.style.display = 'none';
         generating.style.display = 'flex';
-
         // Use setTimeout to allow the spinner to render before blocking
         setTimeout(() => {
           try {
             maze = new MazeGenerator(size, size, diff);
             maze.generate();
-
             // Calculate cell size to fit container
             const containerRect = container.getBoundingClientRect();
             const availW = containerRect.width - 20;
             const availH = Math.min(600, window.innerHeight * 0.6);
             const cellSize = MazeGenerator.calculateCellSize(availW, availH, size, size, 10);
-
             // Render
             maze.render(canvas, {
               cellSize: cellSize,
               showSolution: showSol,
             });
-
             generating.style.display = 'none';
             canvas.style.display = 'block';
-
             // Animate (fade in effect)
             canvas.classList.remove('fade-in');
             void canvas.offsetWidth; // trigger reflow
@@ -221,7 +190,6 @@
           }
         }, 50);
       });
-
       // Export PNG
       btnExport.addEventListener('click', () => {
         if (!maze || !maze.generated) return;
@@ -230,7 +198,6 @@
         link.href = maze.toPNG({ showSolution: showSolution.checked });
         link.click();
       });
-
       // Reset
       btnReset.addEventListener('click', () => {
         canvas.style.display = 'none';
@@ -238,14 +205,12 @@
         generating.style.display = 'none';
         maze = null;
       });
-
       // Auto-generate on solution checkbox change
       showSolution.addEventListener('change', () => {
         if (maze && maze.generated) {
           btnGenerate.click();
         }
       });
-
       // Re-generate on language change (re-translate triggered by translator)
       // The translator fires DOMContentLoaded first, already handled.
     });

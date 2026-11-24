@@ -34,19 +34,16 @@
       </nav>
     </div>
   </header>
-
   <main>
     <section class="hero fade-in">
       <h1 data-i18n="print-title">Printable Mazes</h1>
       <p data-i18n="print-subtitle">Generate ready-to-print mazes for kids and adults.</p>
     </section>
-
     <div class="card fade-in" style="animation-delay: 0.1s;">
       <div class="card-header">
         <h2 data-i18n="print-title">Printable Mazes</h2>
         <p data-i18n="print-subtitle">Generate ready-to-print mazes for kids and adults.</p>
       </div>
-
       <div class="controls-grid">
         <div class="form-group">
           <label data-i18n="print-grid-label">Mazes per page</label>
@@ -56,13 +53,11 @@
             <option value="9" data-i18n="print-nine">9 per page</option>
           </select>
         </div>
-
         <div class="form-group">
           <label data-i18n="gen-label-size">Size</label>
           <input type="range" id="print-size" min="5" max="30" value="12">
           <span class="range-value" id="print-size-value">12</span>
         </div>
-
         <div class="form-group">
           <label data-i18n="print-difficulty">Difficulty</label>
           <select id="print-difficulty">
@@ -72,17 +67,14 @@
           </select>
         </div>
       </div>
-
       <div class="btn-group">
         <button class="btn btn-primary" id="btn-print-generate" data-i18n="print-btn-generate">Generate</button>
         <button class="btn btn-secondary" id="btn-print-print" data-i18n="print-btn-print">Print (Ctrl+P)</button>
       </div>
-
       <p style="color: var(--text-muted); font-size: 0.85rem; margin-top: 1rem; text-align: center;" data-i18n="print-hint">
         Tip: use Ctrl+P (Cmd+P on Mac) then select "Save as PDF" to get a print-ready PDF file.
       </p>
     </div>
-
     <div class="card fade-in" style="animation-delay: 0.2s; margin-top: 1.5rem;">
       <div class="maze-container" id="print-container">
         <div class="maze-placeholder" id="print-placeholder">
@@ -93,7 +85,6 @@
       </div>
     </div>
   </main>
-
   <footer>
     <div class="footer-inner">
       <div class="footer-grid">
@@ -110,12 +101,6 @@
           <ul>
             <li><a href="/legal/privacy.html" data-i18n="footer-legal-privacy">Privacy Policy</a></li>
             <li><a href="/legal/terms.html" data-i18n="footer-legal-terms">Terms of Service</a></li>
-            <li><a href="/legal/contact.html" data-i18n="footer-legal-contact">Contact</a></li>
-          </ul>
-        </div>
-        <div class="cross-links">
-          <strong data-i18n="footer-cross-title">🇬🇧 Free Online Tools:</strong>
-          <a href="https://pseudo-generator.com">Pseudo Generator</a> •
           <a href="https://maze-creator.com">Maze Generator</a> •
           <a href="https://deadline-calculator.com">Deadline Calculator</a> •
           <a href="https://tap-tempo.net">BPM Counter</a>
@@ -126,7 +111,6 @@
       </div>
     </div>
   </footer>
-
   <script src="/js/translator.js"></script>
   <script src="/js/maze-generator.js"></script>
   <script>
@@ -139,34 +123,27 @@
       const diffSelect = document.getElementById('print-difficulty');
       const btnGenerate = document.getElementById('btn-print-generate');
       const btnPrint = document.getElementById('btn-print-print');
-
       sizeInput.addEventListener('input', () => {
         sizeValue.textContent = sizeInput.value;
       });
-
       btnGenerate.addEventListener('click', () => {
         const count = parseInt(gridSelect.value);
         const size = parseInt(sizeInput.value);
         const diff = diffSelect.value;
-
         placeholder.style.display = 'none';
         output.style.display = 'block';
         output.innerHTML = '';
-
         const containerWidth = document.getElementById('print-container').clientWidth - 20;
         const cols = count === 1 ? 1 : (count === 4 ? 2 : 3);
         const rows = Math.ceil(count / cols);
         const cellSize = Math.max(6, Math.min(20, Math.floor((containerWidth / cols - 20) / size)));
-
         output.style.display = 'grid';
         output.style.gridTemplateColumns = `repeat(${cols}, 1fr)`;
         output.style.gap = '10px';
         output.style.padding = '10px';
-
         for (let i = 0; i < count; i++) {
           const maze = new MazeGenerator(size, size, diff);
           maze.generate();
-
           const canvas = document.createElement('canvas');
           maze.render(canvas, { cellSize, showSolution: false });
           canvas.style.width = '100%';
@@ -176,7 +153,6 @@
           output.appendChild(canvas);
         }
       });
-
       btnPrint.addEventListener('click', () => {
         window.print();
       });
