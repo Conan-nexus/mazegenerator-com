@@ -6,14 +6,14 @@
   <title data-i18n="site-title">Maze Generator</title>
   <meta name="description" content="Generate unlimited mazes online — free, no signup. Choose size, difficulty, and shape. Export as PNG, print, or solve instantly.">
   <meta name="keywords" content="maze generator, labyrinth, online maze, printable maze, maze solver, free tool">
-  <meta name="author" content="MazeGenerator.com">
+  <meta name="author" content="Maze-Creator.com">
 
   <!-- Open Graph -->
   <meta property="og:title" content="Maze Generator — Free Online Maze Generator">
   <meta property="og:description" content="Generate unlimited mazes online — free, no signup. Choose size, difficulty, and shape. Export as PNG, print, or solve instantly.">
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://maze-creator.com">
-  <meta property="og:site_name" content="MazeGenerator.com">
+  <meta property="og:site_name" content="Maze-Creator.com">
 
   <!-- Canonical -->
   <link rel="canonical" href="https://maze-creator.com/">
@@ -147,7 +147,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <p data-i18n="footer-copyright">© 2025 MazeGenerator.com — All rights reserved.</p>
+        <p data-i18n="footer-copyright">© 2026 Maze-Creator.com — All rights reserved.</p>
       </div>
     </div>
   </footer>
@@ -191,14 +191,14 @@
         // Use setTimeout to allow the spinner to render before blocking
         setTimeout(() => {
           try {
-            maze = new MazeGenerator(size, size, diff);
+            maze = new Maze Creator(size, size, diff);
             maze.generate();
 
             // Calculate cell size to fit container
             const containerRect = container.getBoundingClientRect();
             const availW = containerRect.width - 20;
             const availH = Math.min(600, window.innerHeight * 0.6);
-            const cellSize = MazeGenerator.calculateCellSize(availW, availH, size, size, 10);
+            const cellSize = Maze Creator.calculateCellSize(availW, availH, size, size, 10);
 
             // Render
             maze.render(canvas, {
