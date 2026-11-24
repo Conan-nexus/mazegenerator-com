@@ -192,14 +192,14 @@
         // Use setTimeout to allow the spinner to render before blocking
         setTimeout(() => {
           try {
-            maze = new Maze Creator(size, size, diff);
+            maze = new MazeGenerator(size, size, diff);
             maze.generate();
 
             // Calculate cell size to fit container
             const containerRect = container.getBoundingClientRect();
             const availW = containerRect.width - 20;
             const availH = Math.min(600, window.innerHeight * 0.6);
-            const cellSize = Maze Creator.calculateCellSize(availW, availH, size, size, 10);
+            const cellSize = MazeGenerator.calculateCellSize(availW, availH, size, size, 10);
 
             // Render
             maze.render(canvas, {
