@@ -67,7 +67,7 @@ const lang = {
     'terms-title': "Conditions d'Utilisation",
     'contact-title': 'Contact',
     'last-updated': 'Dernière mise à jour :',
-    'legal-contact-email': 'contact@mazegenerator.com',
+    'legal-contact-email': 'contact@maze-creator.com',
     'legal-contact-address': '123 Rue des Labyrinthes, 75001 Paris, France',
 
     /* Footer */
@@ -151,7 +151,7 @@ const lang = {
     'terms-title': 'Terms of Service',
     'contact-title': 'Contact',
     'last-updated': 'Last updated:',
-    'legal-contact-email': 'contact@mazegenerator.com',
+    'legal-contact-email': 'contact@maze-creator.com',
     'legal-contact-address': '123 Maze Street, 75001 Paris, France',
 
     /* Footer */
