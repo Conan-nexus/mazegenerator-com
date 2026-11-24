@@ -76,14 +76,6 @@
             <option value="hard" data-i18n="gen-hard">Hard</option>
           </select>
         </div>
-
-        <div class="form-group">
-          <label data-i18n="gen-label-shape">Shape</label>
-          <select id="maze-shape">
-            <option value="square" data-i18n="gen-square">Square</option>
-            <option value="hexagonal" disabled data-i18n="gen-hexagonal">Hexagonal</option>
-          </select>
-        </div>
       </div>
 
       <div class="checkbox-group">
@@ -165,7 +157,6 @@
       const sizeInput = document.getElementById('maze-size');
       const sizeValue = document.getElementById('size-value');
       const diffSelect = document.getElementById('maze-difficulty');
-      const shapeSelect = document.getElementById('maze-shape');
       const showSolution = document.getElementById('show-solution');
       const btnGenerate = document.getElementById('btn-generate');
       const btnExport = document.getElementById('btn-export');
