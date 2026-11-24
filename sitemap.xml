@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mazegenerator.com/</loc><priority>1.0</priority></url>
-  <url><loc>https://mazegenerator.com/tools/printable-mazes.html</loc><priority>0.8</priority></url>
-  <url><loc>https://mazegenerator.com/tools/maze-solver.html</loc><priority>0.8</priority></url>
-  <url><loc>https://mazegenerator.com/legal/privacy.html</loc><priority>0.3</priority></url>
-  <url><loc>https://mazegenerator.com/legal/terms.html</loc><priority>0.3</priority></url>
-  <url><loc>https://mazegenerator.com/legal/contact.html</loc><priority>0.3</priority></url>
+  <url><loc>https://maze-creator.com/</loc><priority>1.0</priority></url>
+  <url><loc>https://maze-creator.com/tools/printable-mazes.html</loc><priority>0.8</priority></url>
+  <url><loc>https://maze-creator.com/tools/maze-solver.html</loc><priority>0.8</priority></url>
+  <url><loc>https://maze-creator.com/legal/privacy.html</loc><priority>0.3</priority></url>
+  <url><loc>https://maze-creator.com/legal/terms.html</loc><priority>0.3</priority></url>
+  <url><loc>https://maze-creator.com/legal/contact.html</loc><priority>0.3</priority></url>
 </urlset>
