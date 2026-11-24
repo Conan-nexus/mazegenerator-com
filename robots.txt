@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://mazegenerator.com/sitemap.xml
