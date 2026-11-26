@@ -50,7 +50,7 @@ const lang = {
     /* Solver */
     'solver-title': 'Solveur de Labyrinthe',
     'solver-subtitle': 'Téléchargez une image de labyrinthe ou dessinez-en un et trouvez la solution.',
-    'solver-upload-hint': 'Cliquez ou glissez-déposez une image de labyrinthe ici',
+    'solver-upload-hint': 'Téléchargez une image de labyrinthe (PNG/JPG) :',
     'solver-upload-sub': 'PNG, JPG ou WebP — jusqu\'à 10 Mo',
     'solver-or': 'ou',
     'solver-draw': 'Dessiner un labyrinthe',
@@ -80,7 +80,7 @@ const lang = {
     'footer-legal-terms': "Conditions d'utilisation",
     'footer-legal-contact': 'Contact',
     'footer-cross-title': '🇬🇧 Free Online Tools:',
-    'footer-copyright': '© 2025 MazeGenerator.com — Tous droits réservés.',
+    'footer-copyright': '© 2026 MazeGenerator.com — Tous droits réservés.',
 
     /* Errors / Misc */
     'error-generic': 'Une erreur est survenue.',
@@ -134,7 +134,7 @@ const lang = {
     /* Solver */
     'solver-title': 'Maze Solver',
     'solver-subtitle': 'Upload a maze image or draw one and find the solution.',
-    'solver-upload-hint': 'Click or drag & drop a maze image here',
+    'solver-upload-hint': 'Upload maze image (PNG/JPG):',
     'solver-upload-sub': 'PNG, JPG or WebP — up to 10 MB',
     'solver-or': 'or',
     'solver-draw': 'Draw a maze',
@@ -164,7 +164,7 @@ const lang = {
     'footer-legal-terms': 'Terms of Service',
     'footer-legal-contact': 'Contact',
     'footer-cross-title': '🇬🇧 Free Online Tools:',
-    'footer-copyright': '© 2025 MazeGenerator.com — All rights reserved.',
+    'footer-copyright': '© 2026 Maze-Creator.com — All rights reserved.',
 
     /* Errors / Misc */
     'error-generic': 'An error occurred.',
