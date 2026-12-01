@@ -33,6 +33,35 @@ const lang = {
     'gen-btn-reset': 'Réinitialiser',
     'gen-placeholder': 'Ajustez les paramètres et cliquez sur Générer',
     'gen-generating': 'Génération en cours…',
+    'ad-label': 'Publicité',
+
+    /* How-to */
+    'howto-title': 'Comment créer un labyrinthe',
+    'howto-subtitle': 'Suivez ces étapes simples',
+    'howto-step1': 'Définir la taille',
+    'howto-step1-desc': 'Utilisez le curseur pour choisir de 5×5 à 50×50.',
+    'howto-step2': 'Choisir la difficulté',
+    'howto-step2-desc': 'Sélectionnez Facile, Moyen ou Difficile.',
+    'howto-step3': 'Afficher la solution',
+    'howto-step3-desc': 'Optionnellement, affichez le chemin de solution.',
+    'howto-step4': 'Générer & exporter',
+    'howto-step4-desc': 'Cliquez sur Générer, puis Exporter PNG.',
+
+    /* FAQ */
+    'faq-title': 'Foire Aux Questions',
+    'faq-q1': 'Le générateur de labyrinthes est-il vraiment gratuit ?',
+    'faq-q1-a': 'Oui, 100 % gratuit. Pas d\'inscription, pas de limites, pas de frais cachés.',
+    'faq-q2': 'Quelles tailles de labyrinthe sont disponibles ?',
+    'faq-q2-a': 'De 5×5 à 50×50. Ajustez le curseur à la taille souhaitée.',
+    'faq-q3': 'Puis-je imprimer les labyrinthes que je crée ?',
+    'faq-q3-a': 'Oui, utilisez Exporter PNG pour télécharger en image, puis imprimez. Ou visitez Labyrinthes à imprimer.',
+    'faq-q4': 'Est-ce que chaque labyrinthe a une solution ?',
+    'faq-q4-a': 'Oui, chaque labyrinthe a exactement une solution garantie.',
+
+    /* Guide */
+    'guide-cta': '📖 Lisez notre guide complet :',
+    'guide-link': 'Comment créer des labyrinthes →',
+    'guide-link-fr': 'Comment créer des labyrinthes →',
 
     /* Printable */
     'print-title': 'Labyrinthes à Imprimer',
@@ -117,6 +146,35 @@ const lang = {
     'gen-btn-reset': 'Reset',
     'gen-placeholder': 'Adjust settings and click Generate',
     'gen-generating': 'Generating…',
+    'ad-label': 'Advertisement',
+
+    /* How-to */
+    'howto-title': 'How to Create a Maze',
+    'howto-subtitle': 'Follow these simple steps',
+    'howto-step1': 'Set size',
+    'howto-step1-desc': 'Use the slider to choose from 5×5 to 50×50.',
+    'howto-step2': 'Choose difficulty',
+    'howto-step2-desc': 'Select Easy, Medium or Hard.',
+    'howto-step3': 'Toggle solution',
+    'howto-step3-desc': 'Optionally show the solution path.',
+    'howto-step4': 'Generate & export',
+    'howto-step4-desc': 'Click Generate, then Export PNG.',
+
+    /* FAQ */
+    'faq-title': 'Frequently Asked Questions',
+    'faq-q1': 'Is the maze generator really free?',
+    'faq-q1-a': 'Yes, 100% free. No signup, no limits, no hidden charges.',
+    'faq-q2': 'What maze sizes are available?',
+    'faq-q2-a': 'From 5×5 up to 50×50. Adjust the slider to your preferred size.',
+    'faq-q3': 'Can I print the mazes I create?',
+    'faq-q3-a': 'Yes, use Export PNG to download as an image, then print. Or visit Printable Mazes.',
+    'faq-q4': 'Does every maze have a solution?',
+    'faq-q4-a': 'Yes, each maze has exactly one guaranteed solution.',
+
+    /* Guide */
+    'guide-cta': '📖 Read our full guide:',
+    'guide-link': 'How to Create Mazes →',
+    'guide-link-fr': 'Comment créer des labyrinthes →',
 
     /* Printable */
     'print-title': 'Printable Mazes',
