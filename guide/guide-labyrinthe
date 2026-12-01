@@ -86,9 +86,9 @@
         <div class="footer-col">
           <h3>Informations Légales</h3>
           <ul>
-            <li><a href="/legal/privacy.html">Confidentialité</a></li>
-            <li><a href="/legal/mentions-legales.html">Mentions Légales</a></li>
-            <li><a href="/legal/terms.html">CGU</a></li>
+            <li><a href="/legal/privacy">Confidentialité</a></li>
+            <li><a href="/legal/mentions-legales">Mentions Légales</a></li>
+            <li><a href="/legal/terms">CGU</a></li>
           </ul>
         </div>
         <div class="cross-links">
