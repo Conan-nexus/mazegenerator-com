@@ -25,6 +25,60 @@
 
   <link rel="stylesheet" href="/css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
+
+  <!-- Schema.org HowTo + FAQ -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebPage",
+    "name": "Maze Generator — Free Online Maze Generator",
+    "description": "Generate unlimited mazes online — free, no signup. Choose size, difficulty, and shape. Export as PNG, print, or solve instantly.",
+    "url": "https://maze-creator.com",
+    "mainEntity": [
+      {
+        "@type": "HowTo",
+        "name": "How to create a maze online",
+        "description": "Steps to generate and export a maze",
+        "step": [
+          {"@type": "HowToStep", "position": 1, "name": "Set size", "text": "Use the slider to choose maze size from 5x5 to 50x50."},
+          {"@type": "HowToStep", "position": 2, "name": "Choose difficulty", "text": "Select Easy, Medium or Hard difficulty."},
+          {"@type": "HowToStep", "position": 3, "name": "Toggle solution", "text": "Optionally show the solution path."},
+          {"@type": "HowToStep", "position": 4, "name": "Generate & export", "text": "Click Generate to create your maze, then Export PNG to download."}
+        ]
+      },
+      {
+        "@type": "FAQPage",
+        "mainEntity": [
+          {
+            "@type": "Question",
+            "name": "Is the maze generator really free?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Yes, 100% free. No signup, no limits, no hidden charges."}
+          },
+          {
+            "@type": "Question",
+            "name": "What maze sizes are available?",
+            "acceptedAnswer": {"@type": "Answer", "text": "You can create mazes from 5x5 up to 50x50. Adjust the slider to your preferred size."}
+          },
+          {
+            "@type": "Question",
+            "name": "Can I print the mazes I create?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Yes, use Export PNG to download your maze as an image, then print it. You can also visit our Printable Mazes page."}
+          },
+          {
+            "@type": "Question",
+            "name": "Does the maze always have a solution?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Yes, every generated maze has exactly one guaranteed solution using a randomized algorithm."}
+          },
+          {
+            "@type": "Question",
+            "name": "Can I solve a maze image automatically?",
+            "acceptedAnswer": {"@type": "Answer", "text": "Yes, use our Maze Solver tool to upload a maze image and find the solution path instantly."}
+          }
+        ]
+      }
+    ]
+  }
+  </script>
 </head>
 <body>
   <!-- Header -->
@@ -109,6 +163,58 @@
     <div class="ad-placeholder">
       <!-- Google AdSense - insérer le code ici -->
       <span data-i18n="ad-label">Advertisement</span>
+    </div>
+
+    <!-- How-to Section -->
+    <div class="card">
+      <div class="card-header">
+        <h2 data-i18n="howto-title">How to Create a Maze</h2>
+        <p data-i18n="howto-subtitle">Follow these simple steps</p>
+      </div>
+      <ol style="color: var(--text-secondary); line-height: 1.8; padding-left: 1.2rem;">
+        <li><strong data-i18n="howto-step1">Set size</strong> — <span data-i18n="howto-step1-desc">Use the slider to choose from 5×5 to 50×50.</span></li>
+        <li><strong data-i18n="howto-step2">Choose difficulty</strong> — <span data-i18n="howto-step2-desc">Select Easy, Medium or Hard.</span></li>
+        <li><strong data-i18n="howto-step3">Toggle solution</strong> — <span data-i18n="howto-step3-desc">Optionally show the solution path.</span></li>
+        <li><strong data-i18n="howto-step4">Generate & export</strong> — <span data-i18n="howto-step4-desc">Click Generate, then Export PNG.</span></li>
+      </ol>
+    </div>
+
+    <!-- FAQ Section -->
+    <div class="card" itemscope="" itemtype="https://schema.org/FAQPage">
+      <div class="card-header">
+        <h2 data-i18n="faq-title">Frequently Asked Questions</h2>
+      </div>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name" data-i18n="faq-q1">Is the maze generator really free?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" data-i18n="faq-q1-a">Yes, 100% free. No signup, no limits, no hidden charges.</p>
+        </div>
+      </div>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name" data-i18n="faq-q2">What maze sizes are available?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" data-i18n="faq-q2-a">From 5×5 up to 50×50. Adjust the slider to your preferred size.</p>
+        </div>
+      </div>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name" data-i18n="faq-q3">Can I print the mazes I create?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" data-i18n="faq-q3-a">Yes, use Export PNG to download as an image, then print. Or visit Printable Mazes.</p>
+        </div>
+      </div>
+      <div itemscope="" itemprop="mainEntity" itemtype="https://schema.org/Question">
+        <h3 itemprop="name" data-i18n="faq-q4">Does every maze have a solution?</h3>
+        <div itemprop="acceptedAnswer" itemscope="" itemtype="https://schema.org/Answer">
+          <p itemprop="text" data-i18n="faq-q4-a">Yes, each maze has exactly one guaranteed solution.</p>
+        </div>
+      </div>
+    </div>
+
+    <!-- Guide Link -->
+    <div class="card" style="text-align:center;">
+      <p data-i18n="guide-cta">📖 Read our full guide:</p>
+      <a href="/guide/maze-generator-guide" class="btn btn-primary" data-i18n="guide-link">How to Create Mazes →</a>
+      <a href="/guide/guide-labyrinthe" class="btn btn-primary" style="display:none;" data-i18n="guide-link-fr">Comment créer des labyrinthes →</a>
     </div>
   </main>
 

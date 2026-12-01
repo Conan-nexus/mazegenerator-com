@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Comment créer des labyrinthes — Guide Maze Generator</title>
+  <meta name="description" content="Apprenez à créer, personnaliser et exporter des labyrinthes en ligne. Générateur de labyrinthes gratuit avec taille, difficulté et export PNG.">
+  <meta property="og:title" content="Comment créer des labyrinthes — Guide Maze Generator">
+  <meta property="og:description" content="Apprenez à créer, personnaliser et exporter des labyrinthes en ligne. Générateur gratuit.">
+  <meta property="og:url" content="https://maze-creator.com/guide/guide-labyrinthe">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://maze-creator.com/guide/guide-labyrinthe">
+  <link rel="stylesheet" href="/css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3353013606252128" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-3353013606252128">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Maze Generator", "item": "https://maze-creator.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://maze-creator.com/guide/guide-labyrinthe"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo"><span class="logo-icon">🌀</span> Maze Generator</a>
+      <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button>
+      <nav>
+        <a href="/">Accueil</a>
+        <a href="/tools/printable-mazes">Labyrinthes Imprimables</a>
+        <a href="/tools/maze-solver">Solveur</a>
+        <a href="/guide/guide-labyrinthe" class="active">Guide</a>
+        <div class="lang-switcher">
+          <button class="lang-btn active">FR</button>
+          <button class="lang-btn" onclick="window.location.href='/guide/maze-generator-guide'">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="legal-content">
+      <h1>Comment créer des labyrinthes</h1>
+      <p class="last-updated">Dernière mise à jour : Décembre 2026</p>
+
+      <h2>1. Choisir la taille du labyrinthe</h2>
+      <p>Utilisez le curseur pour définir les dimensions (5×5 à 50×50). Les petits labyrinthes sont parfaits pour les enfants et les puzzles rapides. Les plus grands offrent un véritable défi.</p>
+
+      <h2>2. Sélectionner la difficulté</h2>
+      <ul>
+        <li><strong>Facile</strong> — Chemins courts, larges couloirs. Idéal pour les débutants.</li>
+        <li><strong>Moyen</strong> — Complexité modérée. Équilibré pour la plupart des joueurs.</li>
+        <li><strong>Difficile</strong> — Labyrinthes complexes avec longs chemins. Pour experts.</li>
+      </ul>
+
+      <h2>3. Afficher ou masquer la solution</h2>
+      <p>Activez "Afficher la solution" pour superposer le chemin correct en couleur. Utile pour vérifier votre travail ou apprendre des stratégies de résolution.</p>
+
+      <h2>4. Générer votre labyrinthe</h2>
+      <p>Cliquez sur "Générer". Votre labyrinthe est créé instantanément avec un algorithme aléatoire garantissant un résultat unique à chaque fois.</p>
+
+      <h2>5. Exporter en PNG</h2>
+      <p>Cliquez sur "Exporter PNG" pour télécharger votre labyrinthe en haute qualité pour l'impression ou le partage.</p>
+
+      <h2>6. Résoudre avec notre solveur</h2>
+      <p>Visitez notre <a href="/tools/maze-solver">Solveur de Labyrinthe</a> pour télécharger une image de labyrinthe et trouver automatiquement le chemin de solution.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Outils</h3>
+          <ul>
+            <li><a href="/">Générateur de Labyrinthe</a></li>
+            <li><a href="/tools/printable-mazes">Labyrinthes Imprimables</a></li>
+            <li><a href="/tools/maze-solver">Solveur</a></li>
+            <li><a href="/guide/guide-labyrinthe">Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Informations Légales</h3>
+          <ul>
+            <li><a href="/legal/privacy.html">Confidentialité</a></li>
+            <li><a href="/legal/mentions-legales.html">Mentions Légales</a></li>
+            <li><a href="/legal/terms.html">CGU</a></li>
+          </ul>
+        </div>
+        <div class="cross-links">
+          <strong>🇬🇧 Free Online Tools:</strong>
+          <a href="https://pseudo-generator.com">Pseudo Generator</a> •
+          <a href="https://maze-creator.com">Maze Generator</a> •
+          <a href="https://deadline-calculator.com">Deadline Calculator</a> •
+          <a href="https://tap-tempo.net">BPM Counter</a>
+          <a href="https://actual-ruler.com">Actual Ruler</a> •
+          <a href="https://font-picker.com">Font Picker</a> •
+          <a href="https://check-my-password.com">Password Check</a> •
+          <a href="https://color-palette.net">Color Palette</a> •
+          <a href="https://cover-letter-generator.com">Cover Letter Generator</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Maze-Creator.com — Tous droits réservés.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>

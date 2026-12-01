@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>How to Create Mazes — Maze Generator Guide</title>
+  <meta name="description" content="Learn how to create, customize, and export mazes online. Free maze generator with size, difficulty, and shape options. Export as PNG.">
+  <meta property="og:title" content="How to Create Mazes — Maze Generator Guide">
+  <meta property="og:description" content="Learn how to create, customize, and export mazes online. Free maze generator.">
+  <meta property="og:url" content="https://maze-creator.com/guide/maze-generator-guide">
+  <meta property="og:type" content="article">
+  <link rel="canonical" href="https://maze-creator.com/guide/maze-generator-guide">
+  <link rel="stylesheet" href="/css/style.css">
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3353013606252128" crossorigin="anonymous"></script>
+  <meta name="google-adsense-account" content="ca-pub-3353013606252128">
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BreadcrumbList",
+    "itemListElement": [
+      {"@type": "ListItem", "position": 1, "name": "Maze Generator", "item": "https://maze-creator.com/"},
+      {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://maze-creator.com/guide/maze-generator-guide"}
+    ]
+  }
+  </script>
+</head>
+<body>
+  <header>
+    <div class="header-inner">
+      <a href="/" class="logo"><span class="logo-icon">🌀</span> Maze Generator</a>
+      <button class="menu-toggle" onclick="document.querySelector('nav').classList.toggle('open')" aria-label="Menu">☰</button>
+      <nav>
+        <a href="/">Home</a>
+        <a href="/tools/printable-mazes">Printable Mazes</a>
+        <a href="/tools/maze-solver">Solver</a>
+        <a href="/guide/maze-generator-guide" class="active">Guide</a>
+        <div class="lang-switcher">
+          <button class="lang-btn" onclick="window.location.href='/guide/guide-labyrinthe'">FR</button>
+          <button class="lang-btn active">EN</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <div class="legal-content">
+      <h1>How to Create Mazes</h1>
+      <p class="last-updated">Last updated: December 2026</p>
+
+      <h2>1. Choose Your Maze Size</h2>
+      <p>Use the size slider to set your maze dimensions (5×5 up to 50×50). Smaller mazes are great for kids and quick puzzles. Larger mazes provide a real challenge and are perfect for puzzle enthusiasts.</p>
+
+      <h2>2. Select Difficulty</h2>
+      <p>Pick from three difficulty levels:</p>
+      <ul>
+        <li><strong>Easy</strong> — Shorter paths, wider corridors, simple dead ends. Ideal for children or beginners.</li>
+        <li><strong>Medium</strong> — Moderate complexity with more turns and dead ends. Balanced for most players.</li>
+        <li><strong>Hard</strong> — Complex labyrinths with long paths and many dead ends. For experienced solvers.</li>
+      </ul>
+
+      <h2>3. Show or Hide the Solution</h2>
+      <p>Toggle "Show solution" to overlay the correct path in a different color. This is helpful for checking your work or learning maze-solving strategies. When disabled, the maze is ready for solving.</p>
+
+      <h2>4. Generate Your Maze</h2>
+      <p>Click the "Generate" button. Your maze is created instantly using a randomized algorithm that guarantees a unique result every time — each maze has exactly one solution.</p>
+
+      <h2>5. Export as PNG</h2>
+      <p>Once generated, click "Export PNG" to download your maze as a high-quality image. Use it for printing, sharing, or publishing. The export includes the solution if visible.</p>
+
+      <h2>6. Solve with Our Solver</h2>
+      <p>Visit our <a href="/tools/maze-solver">Maze Solver</a> to upload a maze image and find the solution path automatically. Supports various maze styles and formats.</p>
+    </div>
+  </main>
+
+  <footer>
+    <div class="footer-inner">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h3>Tools</h3>
+          <ul>
+            <li><a href="/">Maze Generator</a></li>
+            <li><a href="/tools/printable-mazes">Printable Mazes</a></li>
+            <li><a href="/tools/maze-solver">Maze Solver</a></li>
+            <li><a href="/guide/maze-generator-guide">Guide</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h3>Legal</h3>
+          <ul>
+            <li><a href="/legal/privacy.html">Privacy Policy</a></li>
+            <li><a href="/legal/mentions-legales.html">Mentions Légales</a></li>
+            <li><a href="/legal/terms.html">Terms of Service</a></li>
+          </ul>
+        </div>
+        <div class="cross-links">
+          <strong>🇬🇧 Free Online Tools:</strong>
+          <a href="https://pseudo-generator.com">Pseudo Generator</a> •
+          <a href="https://maze-creator.com">Maze Generator</a> •
+          <a href="https://deadline-calculator.com">Deadline Calculator</a> •
+          <a href="https://tap-tempo.net">BPM Counter</a>
+          <a href="https://actual-ruler.com">Actual Ruler</a> •
+          <a href="https://font-picker.com">Font Picker</a> •
+          <a href="https://check-my-password.com">Password Check</a> •
+          <a href="https://color-palette.net">Color Palette</a> •
+          <a href="https://cover-letter-generator.com">Cover Letter Generator</a>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Maze-Creator.com — All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+</body>
+</html>
