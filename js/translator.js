@@ -5,7 +5,7 @@
 const lang = {
   fr: {
     /* Header / Nav */
-    'site-title': 'Maze Generator',
+    'site-title': 'Générateur de Labyrinthe — Créateur de Labyrinthes Gratuit',
     'nav-home': 'Accueil',
     'nav-printable': 'Labyrinthes à imprimer',
     'nav-solver': 'Solveur',
@@ -50,7 +50,7 @@ const lang = {
     /* FAQ */
     'faq-title': 'Foire Aux Questions',
     'faq-q1': 'Le générateur de labyrinthes est-il vraiment gratuit ?',
-    'faq-q1-a': 'Oui, 100 % gratuit. Pas d\'inscription, pas de limites, pas de frais cachés.',
+    'faq-q1-a': 'Oui, 100 % gratuit. Pas d\u2019inscription, pas de limites, pas de frais cachés.',
     'faq-q2': 'Quelles tailles de labyrinthe sont disponibles ?',
     'faq-q2-a': 'De 5×5 à 50×50. Ajustez le curseur à la taille souhaitée.',
     'faq-q3': 'Puis-je imprimer les labyrinthes que je crée ?',
@@ -80,7 +80,7 @@ const lang = {
     'solver-title': 'Solveur de Labyrinthe',
     'solver-subtitle': 'Téléchargez une image de labyrinthe ou dessinez-en un et trouvez la solution.',
     'solver-upload-hint': 'Téléchargez une image de labyrinthe (PNG/JPG) :',
-    'solver-upload-sub': 'PNG, JPG ou WebP — jusqu\'à 10 Mo',
+    'solver-upload-sub': 'PNG, JPG ou WebP — jusqu\u2019à 10 Mo',
     'solver-or': 'ou',
     'solver-draw': 'Dessiner un labyrinthe',
     'solver-btn-solve': 'Résoudre',
@@ -89,7 +89,7 @@ const lang = {
     'solver-result-path': 'Longueur du chemin',
     'solver-result-no-path': 'Aucun chemin trouvé',
     'solver-error-upload': 'Veuillez télécharger une image',
-    'solver-error-format': 'Format d\'image non supporté',
+    'solver-error-format': "Format d'image non supporté",
 
     /* Legal */
     'privacy-title': 'Politique de Confidentialité',
@@ -118,7 +118,7 @@ const lang = {
 
   en: {
     /* Header / Nav */
-    'site-title': 'Maze Generator',
+    'site-title': 'Maze Generator — Free Online Maze Creator',
     'nav-home': 'Home',
     'nav-printable': 'Printable Mazes',
     'nav-solver': 'Solver',
