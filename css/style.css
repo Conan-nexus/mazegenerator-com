@@ -97,6 +97,14 @@ header {
   font-size: 1.5rem;
 }
 
+.logo .logo-img {
+  width: 24px;
+  height: 24px;
+  border-radius: 3px;
+  max-width: 24px;
+  max-height: 24px;
+}
+
 /* Navigation */
 nav {
   display: flex;
