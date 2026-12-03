@@ -1,0 +1,4 @@
+# Ghost routes - retourner 404 au lieu de la homepage
+/legal/contact.html /404.html 404
+/legal/privacy1 /404.html 404
+/legal/contact /404.html 404
