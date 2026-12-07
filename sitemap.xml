@@ -5,4 +5,7 @@
   <url><loc>https://maze-creator.com/tools/maze-solver</loc><priority>0.8</priority></url>
   <url><loc>https://maze-creator.com/guide/maze-generator-guide</loc><priority>0.7</priority></url>
   <url><loc>https://maze-creator.com/guide/guide-labyrinthe</loc><priority>0.7</priority></url>
+  <url><loc>https://maze-creator.com/legal/privacy</loc><priority>0.3</priority></url>
+  <url><loc>https://maze-creator.com/legal/terms</loc><priority>0.3</priority></url>
+  <url><loc>https://maze-creator.com/legal/mentions-legales</loc><priority>0.3</priority></url>
 </urlset>
