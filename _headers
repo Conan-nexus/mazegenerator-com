@@ -1,0 +1,3 @@
+# Fix content-type for extensionless guide pages
+/guide/*
+  Content-Type: text/html
