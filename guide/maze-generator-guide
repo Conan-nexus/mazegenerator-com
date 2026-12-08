@@ -3,13 +3,17 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>How to Create Mazes — Maze Generator Guide</title>
-  <meta name="description" content="Learn how to create, customize, and export mazes online. Free maze generator with size, difficulty, and shape options. Export as PNG.">
-  <meta property="og:title" content="How to Create Mazes — Maze Generator Guide">
-  <meta property="og:description" content="Learn how to create, customize, and export mazes online. Free maze generator.">
+  <title>How to Create and Solve Mazes — Complete Guide (2026) | Maze Creator</title>
+  <meta name="description" content="Complete guide to creating, customizing, solving, and printing mazes online. Learn tips for perfect labyrinths, export tricks, and how our maze solver works.">
+  <meta property="og:title" content="How to Create and Solve Mazes — Complete Guide">
+  <meta property="og:description" content="Complete guide to creating, customizing, solving, and printing mazes online. Free maze generator tips and tricks.">
   <meta property="og:url" content="https://maze-creator.com/guide/maze-generator-guide">
   <meta property="og:type" content="article">
+  <meta property="og:image" content="https://maze-creator.com/img/logo.png">
   <link rel="canonical" href="https://maze-creator.com/guide/maze-generator-guide">
+  <meta name="robots" content="index, follow">
+  <link rel="alternate" hreflang="en" href="https://maze-creator.com/guide/maze-generator-guide">
+  <link rel="alternate" hreflang="fr" href="https://maze-creator.com/guide/guide-labyrinthe">
   <link rel="stylesheet" href="/css/style.css">
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-3353013606252128" crossorigin="anonymous"></script>
   <meta name="google-adsense-account" content="ca-pub-3353013606252128">
@@ -18,11 +22,14 @@
     "@context": "https://schema.org",
     "@type": "BreadcrumbList",
     "itemListElement": [
-      {"@type": "ListItem", "position": 1, "name": "Maze Generator", "item": "https://maze-creator.com/"},
+      {"@type": "ListItem", "position": 1, "name": "Maze Creator", "item": "https://maze-creator.com/"},
       {"@type": "ListItem", "position": 2, "name": "Guide", "item": "https://maze-creator.com/guide/maze-generator-guide"}
     ]
   }
   </script>
+  <style>
+    .guide-content { max-width: 720px; margin: 0 auto; padding: 1.5rem; line-height: 1.7; }
+  </style>
 </head>
 <body>
   <header>
@@ -34,42 +41,148 @@
         <a href="/tools/printable-mazes">Printable Mazes</a>
         <a href="/tools/maze-solver">Solver</a>
         <a href="/guide/maze-generator-guide" class="active">Guide</a>
-        <div class="lang-switcher">
+        <span class="lang-switcher">
           <button class="lang-btn" onclick="window.location.href='/guide/guide-labyrinthe'">FR</button>
           <button class="lang-btn active">EN</button>
-        </div>
+        </span>
       </nav>
     </div>
   </header>
 
   <main>
-    <div class="legal-content">
-      <h1>How to Create Mazes</h1>
-      <p class="last-updated">Last updated: December 2026</p>
+    <article class="guide-content">
+      <h1>How to Create and Solve Mazes — Complete Guide</h1>
+      <p><em>Last updated: December 2026</em></p>
 
-      <h2>1. Choose Your Maze Size</h2>
-      <p>Use the size slider to set your maze dimensions (5×5 up to 50×50). Smaller mazes are great for kids and quick puzzles. Larger mazes provide a real challenge and are perfect for puzzle enthusiasts.</p>
+      <p>Welcome to the complete guide to creating, customizing, solving, and printing mazes online with <a href="/">Maze Creator</a>. Whether you're a teacher preparing classroom activities, a parent looking for fun puzzles, a puzzle book author, or just someone who enjoys labyrinths — this guide covers everything you need.</p>
 
-      <h2>2. Select Difficulty</h2>
-      <p>Pick from three difficulty levels:</p>
+      <h2>What Is a Maze Generator?</h2>
+      <p>A <strong>maze generator</strong> is an online tool that creates random labyrinths instantly. Unlike hand-drawn mazes which take time and effort, our generator uses a randomized algorithm to produce unique mazes of any size (5×5 to 50×50) at the click of a button. Each maze has exactly one solution — guaranteed.</p>
+
+      <p>Maze Creator combines three tools in one:</p>
       <ul>
-        <li><strong>Easy</strong> — Shorter paths, wider corridors, simple dead ends. Ideal for children or beginners.</li>
-        <li><strong>Medium</strong> — Moderate complexity with more turns and dead ends. Balanced for most players.</li>
-        <li><strong>Hard</strong> — Complex labyrinths with long paths and many dead ends. For experienced solvers.</li>
+        <li><strong><a href="/">Maze Generator</a></strong> — Create custom mazes with adjustable size, difficulty, and shape</li>
+        <li><strong><a href="/tools/maze-solver">Maze Solver</a></strong> — Upload or draw a maze and find the solution path instantly</li>
+        <li><strong><a href="/tools/printable-mazes">Printable Mazes</a></strong> — Generate ready-to-print maze pages for kids and adults</li>
       </ul>
 
-      <h2>3. Show or Hide the Solution</h2>
-      <p>Toggle "Show solution" to overlay the correct path in a different color. This is helpful for checking your work or learning maze-solving strategies. When disabled, the maze is ready for solving.</p>
+      <h2>How to Create a Maze — Step by Step</h2>
 
-      <h2>4. Generate Your Maze</h2>
-      <p>Click the "Generate" button. Your maze is created instantly using a randomized algorithm that guarantees a unique result every time — each maze has exactly one solution.</p>
+      <h3>Step 1: Choose Your Maze Size</h3>
+      <p>Use the size slider on the homepage to set your maze dimensions, from a small <strong>5×5</strong> grid up to a challenging <strong>50×50</strong> grid.</p>
 
-      <h2>5. Export as PNG</h2>
-      <p>Once generated, click "Export PNG" to download your maze as a high-quality image. Use it for printing, sharing, or publishing. The export includes the solution if visible.</p>
+      <div class="tip">
+        <strong>💡 Pro tip:</strong> For children ages 4-7, stick to 5×5 to 10×10. For adults or puzzle books, 20×20 to 30×30 offers a satisfying challenge. Use 50×50 for expert-level puzzles.
+      </div>
 
-      <h2>6. Solve with Our Solver</h2>
-      <p>Visit our <a href="/tools/maze-solver">Maze Solver</a> to upload a maze image and find the solution path automatically. Supports various maze styles and formats.</p>
-    </div>
+      <h3>Step 2: Select Difficulty</h3>
+      <p>Three difficulty levels let you control the complexity:</p>
+      <ul>
+        <li><strong>Easy</strong> — Short paths, wide corridors, few dead ends. Ideal for beginners, young children, or quick warm-up puzzles.</li>
+        <li><strong>Medium</strong> — Moderate complexity with more turns, longer paths, and more dead ends. Balanced for casual puzzle solvers.</li>
+        <li><strong>Hard</strong> — Complex labyrinths with long winding paths and many dead ends. Designed for experienced solvers and puzzle enthusiasts.</li>
+      </ul>
+
+      <h3>Step 3: Choose a Shape</h3>
+      <p>Our generator supports two maze shapes:</p>
+      <ul>
+        <li><strong>Square</strong> — Classic rectangular grid, the traditional maze format. Best for printing and solving.</li>
+        <li><strong>Hexagonal</strong> — A honeycomb-style maze with hexagonal cells. More unusual and visually striking. Hex mazes have different path-finding characteristics and can be harder to solve visually.</li>
+      </ul>
+
+      <h3>Step 4: Show or Hide the Solution</h3>
+      <p>Toggle <strong>"Show solution"</strong> before generating to overlay the correct path in a highlighted color. This is helpful for:</p>
+      <ul>
+        <li>Checking your work after solving</li>
+        <li>Learning maze-solving strategies by studying the path</li>
+        <li>Creating answer keys for classroom worksheets</li>
+        <li>Using the maze as a decorative element where the solution adds visual interest</li>
+      </ul>
+
+      <h3>Step 5: Generate Your Maze</h3>
+      <p>Click the <strong>"Generate"</strong> button. Your maze is created instantly using a randomized algorithm — every maze is unique. The algorithm guarantees exactly one valid solution path from start to finish.</p>
+
+      <div class="tip">
+        <strong>💡 Pro tip:</strong> Click Generate multiple times to cycle through different layouts at the same size and difficulty. Each one is different.
+      </div>
+
+      <h3>Step 6: Export as PNG</h3>
+      <p>Once your maze is ready, click <strong>"Export PNG"</strong> to download it as a high-quality image. Uses include:</p>
+      <ul>
+        <li>Printing for classroom activities or party games</li>
+        <li>Including in puzzle books or activity books</li>
+        <li>Sharing on social media</li>
+        <li>Using as a design element in creative projects</li>
+      </ul>
+      <p>The export preserves the current display state — if the solution is visible, it's included in the export. If hidden, you get a clean maze ready for solving.</p>
+
+      <h2>How to Solve a Maze Online</h2>
+      <p>Our <a href="/tools/maze-solver">Maze Solver</a> lets you find the solution to any maze image instantly. Here's how:</p>
+      <ol>
+        <li><strong>Upload</strong> — Take a photo or screenshot of your maze and upload it (PNG, JPG, or WebP, up to 10 MB).</li>
+        <li><strong>Or draw</strong> — Use the built-in drawing tool to sketch a maze directly in your browser.</li>
+        <li><strong>Solve</strong> — Click "Solve" and the solver analyzes the image, finds the shortest path, and highlights it.</li>
+      </ol>
+
+      <div class="tip">
+        <strong>💡 Pro tip:</strong> For best results, upload a clean, well-lit image with good contrast between the walls and paths. Hand-drawn mazes work too but results may vary depending on line quality.
+      </div>
+
+      <h2>How to Print Mazes</h2>
+      <p>The <a href="/tools/printable-mazes">Printable Mazes</a> tool is designed specifically for generating print-ready maze pages. You can choose:</p>
+      <ul>
+        <li><strong>1 maze per page</strong> — Large format, great for young children or detailed puzzles</li>
+        <li><strong>4 mazes per page</strong> — Good for classroom handouts or party activity sheets</li>
+        <li><strong>9 mazes per page</strong> — Compact format, ideal for puzzle books or bulk printing</li>
+      </ul>
+      <p>Each layout includes a difficulty setting. For best print results, use <strong>Ctrl+P</strong> (Cmd+P on Mac) and select "Save as PDF" to generate a PDF file, then print from there.</p>
+
+      <h2>Best Uses for Maze Generator</h2>
+
+      <h3>🎒 Classroom & Education</h3>
+      <p>Mazes are excellent teaching tools. They help develop:</p>
+      <ul>
+        <li><strong>Fine motor skills</strong> — Tracing paths with a pencil improves hand-eye coordination</li>
+        <li><strong>Spatial reasoning</strong> — Navigating a maze develops mental mapping abilities</li>
+        <li><strong>Problem-solving</strong> — Mazes teach planning, patience, and strategic thinking</li>
+        <li><strong>Focus and concentration</strong> — Completing a maze requires sustained attention</li>
+      </ul>
+      <p>Teachers can generate mazes at different difficulty levels to match student abilities, print them for worksheets, or project them on a whiteboard for group solving.</p>
+
+      <h3>📚 Puzzle & Activity Books</h3>
+      <p>Self-published authors (Amazon KDP, etc.) can use Maze Creator to generate unique mazes for activity books. Export as PNG at high resolution for professional print quality. Each maze is algorithmically unique — no risk of duplicate content across pages.</p>
+
+      <h3>🎉 Party Games & Events</h3>
+      <p>Print mazes for children's parties, family game nights, or holiday activities. Create themed mazes by generating them at the right difficulty and printing on colored paper.</p>
+
+      <h3>🧘 Relaxation & Mindfulness</h3>
+      <p>Many adults find solving mazes meditative and relaxing. The focused, repetitive nature of tracing a path from start to finish can reduce stress and improve mental clarity. Generate a large (30×30+) maze, print it, and enjoy a quiet solving session.</p>
+
+      <h2>Frequently Asked Questions</h2>
+
+      <h3>Is the maze generator really free?</h3>
+      <p>Yes — 100% free. No account required, no usage limits, no hidden charges. Generate as many mazes as you want.</p>
+
+      <h3>What sizes are available?</h3>
+      <p>From 5×5 (tiny, great for kids) up to 50×50 (large, challenging). Use the slider to pick any size in between.</p>
+
+      <h3>Does every maze have a solution?</h3>
+      <p>Yes. Every maze generated by our algorithm has exactly one valid solution path from start to finish. No dead-end traps or unsolvable designs.</p>
+
+      <h3>Can I print the mazes I create?</h3>
+      <p>Absolutely. Use the Export PNG button to download as an image, then print. Or use the dedicated <a href="/tools/printable-mazes">Printable Mazes</a> tool for multi-maze pages optimized for printing.</p>
+
+      <h3>Can I use these mazes commercially?</h3>
+      <p>Yes — mazes generated with our tool are free to use for any purpose, including commercial projects like puzzle books, activity books, or educational materials. No attribution required.</p>
+
+      <h3>Does the solver work with hand-drawn mazes?</h3>
+      <p>The solver works best with clean digital images. Hand-drawn mazes can work if the lines are clear and the contrast is good. For reliable results, use mazes generated by our tool.</p>
+
+      <h3>What's the difference between square and hexagonal mazes?</h3>
+      <p>Square mazes use a traditional rectangular grid with four-directional paths (up, down, left, right). Hexagonal mazes use a honeycomb grid with six-directional paths, creating a different solving experience. Hex mazes often look more complex and exotic.</p>
+
+      <p><a href="/" class="back-link">← Back to Maze Creator</a></p>
+    </article>
   </main>
 
   <footer>

@@ -657,6 +657,36 @@ footer {
   margin-bottom: 1.5rem;
 }
 
+/* Guide-specific styles */
+.guide-content .tip {
+  background: rgba(245, 158, 11, 0.1);
+  border-left: 4px solid var(--accent);
+  padding: 0.8rem 1.2rem;
+  border-radius: 8px;
+  margin: 1.5rem 0;
+}
+.guide-content h2 {
+  margin-top: 2.5rem;
+  color: var(--accent);
+}
+.guide-content h3 {
+  margin-top: 1.8rem;
+}
+.guide-content ol li,
+.guide-content ul li {
+  margin-bottom: 0.8rem;
+  line-height: 1.7;
+}
+.guide-content .back-link {
+  display: inline-block;
+  margin-top: 2rem;
+  color: var(--accent);
+  text-decoration: none;
+}
+.guide-content .back-link:hover {
+  text-decoration: underline;
+}
+
 /* ============================================
    Ad placeholder
    ============================================ */

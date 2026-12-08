@@ -9,6 +9,7 @@ const lang = {
     'nav-home': 'Accueil',
     'nav-printable': 'Labyrinthes à imprimer',
     'nav-solver': 'Solveur',
+    'nav-guide': 'Guide',
     'lang-fr': 'FR',
     'lang-en': 'EN',
 
@@ -122,6 +123,7 @@ const lang = {
     'nav-home': 'Home',
     'nav-printable': 'Printable Mazes',
     'nav-solver': 'Solver',
+    'nav-guide': 'Guide',
     'lang-fr': 'FR',
     'lang-en': 'EN',
 
