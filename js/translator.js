@@ -164,6 +164,8 @@ const lang = {
 
     /* FAQ */
     'faq-title': 'Frequently Asked Questions',
+    'faq-q0': 'What is a Maze Counter?',
+    'faq-q0-a': 'A maze counter counts the number of unique paths or dead ends in a generated maze. Use our maze generator to create a maze, then count the paths and solutions visually.',
     'faq-q1': 'Is the maze generator really free?',
     'faq-q1-a': 'Yes, 100% free. No signup, no limits, no hidden charges.',
     'faq-q2': 'What maze sizes are available?',
