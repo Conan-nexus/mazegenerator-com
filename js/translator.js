@@ -10,6 +10,7 @@ const lang = {
     'nav-printable': 'Labyrinthes à imprimer',
     'nav-solver': 'Solveur',
     'nav-guide': 'Guide',
+    'nav-blog': 'Blog',
     'lang-fr': 'FR',
     'lang-en': 'EN',
 
@@ -100,6 +101,23 @@ const lang = {
     'legal-contact-email': 'contact@maze-creator.com',
     'legal-contact-address': '123 Rue des Labyrinthes, 75001 Paris, France',
 
+    /* Blog */
+    'blog-title': 'Blog — Astuces, Histoire & Guides du Générateur de Labyrinthes | Maze Creator',
+    'blog-heading': 'Blog Maze Creator',
+    'blog-subtitle': 'Astuces, guides et histoires sur les labyrinthes.',
+    'blog-read-more': 'Lire la suite →',
+    'blog-meta-date-dec': 'Décembre 2026',
+    'blog-meta-7min': '7 min de lecture',
+    'blog-meta-8min': '8 min de lecture',
+    'blog-post1-title': 'Comment résoudre n\'importe quel labyrinthe : stratégies et astuces',
+    'blog-post1-excerpt': 'Maîtrisez la résolution de labyrinthes avec des stratégies éprouvées : règle de la main droite, remplissage des impasses, algorithme de Pledge, et plus.',
+    'blog-post1-title-fr': 'Comment résoudre n\'importe quel labyrinthe : stratégies et astuces',
+    'blog-post1-excerpt-fr': 'Maîtrisez la résolution de labyrinthes avec des stratégies éprouvées : règle de la main droite, remplissage des impasses, algorithme de Pledge, et plus.',
+    'blog-post2-title': 'L\'histoire des labyrinthes : de la mythologie antique aux puzzles modernes',
+    'blog-post2-excerpt': 'Explorez l\'histoire fascinante des labyrinthes : du mythe grec du Minotaure aux cathédrales médiévales, des jardins de la Renaissance aux générateurs numériques.',
+    'blog-post2-title-fr': 'L\'histoire des labyrinthes : de la mythologie antique aux puzzles modernes',
+    'blog-post2-excerpt-fr': 'Explorez l\'histoire fascinante des labyrinthes : du mythe grec du Minotaure aux cathédrales médiévales, des jardins de la Renaissance aux générateurs numériques.',
+
     /* Footer */
     'footer-tools': 'Outils',
     'footer-legal': 'Informations légales',
@@ -124,6 +142,7 @@ const lang = {
     'nav-printable': 'Printable Mazes',
     'nav-solver': 'Solver',
     'nav-guide': 'Guide',
+    'nav-blog': 'Blog',
     'lang-fr': 'FR',
     'lang-en': 'EN',
 
@@ -227,6 +246,23 @@ const lang = {
     'footer-legal-contact': 'Contact',
     'footer-cross-title': '🇬🇧 Free Online Tools:',
     'footer-copyright': '© 2026 Maze-Creator.com — All rights reserved.',
+
+    /* Blog */
+    'blog-title': 'Blog — Maze Generator Tips, History & Guides | Maze Creator',
+    'blog-heading': 'Maze Creator Blog',
+    'blog-subtitle': 'Tips, guides, and stories about mazes and labyrinths.',
+    'blog-read-more': 'Read more →',
+    'blog-meta-date-dec': 'December 2026',
+    'blog-meta-7min': '7 min read',
+    'blog-meta-8min': '8 min read',
+    'blog-post1-title': 'How to Solve Any Maze: Proven Strategies and Tips',
+    'blog-post1-excerpt': 'Master maze solving with proven strategies: wall-following, dead-end filling, the Pledge algorithm, and more. Step-by-step techniques for tackling any maze.',
+    'blog-post1-title-fr': 'Comment résoudre n\'importe quel labyrinthe : stratégies et astuces',
+    'blog-post1-excerpt-fr': 'Maîtrisez la résolution de labyrinthes avec des stratégies éprouvées : règle de la main droite, remplissage des impasses, algorithme de Pledge, et plus.',
+    'blog-post2-title': 'The History of Mazes: From Ancient Mythology to Modern Puzzles',
+    'blog-post2-excerpt': 'Explore the fascinating history of mazes: from the Greek Minotaur myth to medieval cathedrals, Renaissance hedge mazes, and modern digital generators.',
+    'blog-post2-title-fr': 'L\'histoire des labyrinthes : de la mythologie antique aux puzzles modernes',
+    'blog-post2-excerpt-fr': 'Explorez l\'histoire fascinante des labyrinthes : du mythe grec du Minotaure aux cathédrales médiévales, des jardins de la Renaissance aux générateurs numériques.',
 
     /* Errors / Misc */
     'error-generic': 'An error occurred.',
