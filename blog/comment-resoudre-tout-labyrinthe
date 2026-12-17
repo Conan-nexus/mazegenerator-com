@@ -130,6 +130,7 @@
       <h2>Conclusion</h2>
       <p>Que vous utilisiez la simple règle de la main droite, la méthode systématique de remplissage des impasses, ou que vous laissiez notre <a href="/tools/maze-solver">Solveur de Labyrinthe</a> faire le travail à votre place, résoudre des labyrinthes est un exercice mental gratifiant. Les stratégies abordées ici vous aideront à aborder n'importe quel labyrinthe que notre générateur crée — d'une petite grille 5×5 à une immense grille 50×50. La clé est la pratique : plus vous résolvez de labyrinthes, plus vous devenez rapide pour repérer les motifs et choisir la bonne stratégie.</p>
       <p>Prêt à mettre ces techniques à l'épreuve ? Rendez-vous sur notre <a href="/">Générateur de Labyrinthes</a> pour créer un labyrinthe personnalisé dès maintenant, ou visitez la page <a href="/tools/printable-mazes">Labyrinthes à imprimer</a> pour des jeux prêts à l'emploi. Et si vous êtes bloqué, vous savez que le <a href="/tools/maze-solver">Solveur</a> est à un clic.</p>
+      <p>Astuce impression : vérifiez que le labyrinthe imprimé conserve son échelle exacte. Utilisez notre <a href="https://actual-ruler.com">règle en taille réelle</a> gratuite pour confirmer qu'un carreau de 2 cm mesure bien 2 cm sur le papier avant de remettre le jeu à un enfant.</p>
     </article>
   </main>
 

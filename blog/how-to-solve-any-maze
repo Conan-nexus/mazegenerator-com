@@ -130,6 +130,7 @@
       <h2>Conclusion</h2>
       <p>Whether you use the simple right-hand rule, the systematic dead-end filling method, or let our <a href="/tools/maze-solver">Maze Solver</a> do the work for you, solving mazes is a rewarding mental exercise. The strategies covered here will help you tackle any maze our generator creates — from a tiny 5×5 to a massive 50×50 grid. The key is practice: the more mazes you solve, the faster you become at spotting patterns and choosing the right strategy.</p>
       <p>Ready to put these techniques to the test? Head over to our <a href="/">Maze Generator</a> to create a custom maze right now, or visit the <a href="/tools/printable-mazes">Printable Mazes</a> page for ready-to-print puzzles. And if you get stuck, you know the <a href="/tools/maze-solver">Solver</a> is just a click away.</p>
+      <p>Printing tip: make sure the printed maze keeps its exact scale. Use our free <a href="https://actual-ruler.com">actual size ruler</a> to confirm that a 2 cm cell really measures 2 cm on paper before handing the puzzle to a child.</p>
     </article>
   </main>
 
