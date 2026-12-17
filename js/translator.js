@@ -5,7 +5,7 @@
 const lang = {
   fr: {
     /* Header / Nav */
-    'site-title': 'Générateur de Labyrinthe — Créateur de Labyrinthes Gratuit en Ligne',
+    'site-title': 'Générateur de Labyrinthe Gratuit — Créer, Résoudre et Imprimer en Ligne',
     'nav-home': 'Accueil',
     'nav-printable': 'Labyrinthes à imprimer',
     'nav-solver': 'Solveur',
@@ -137,7 +137,7 @@ const lang = {
 
   en: {
     /* Header / Nav */
-    'site-title': 'Maze Creator & Generator — Free Online Maze Maker',
+    'site-title': 'Maze Generator — Free Online Maze Creator &amp; Solver | Maze Maker',
     'nav-home': 'Home',
     'nav-printable': 'Printable Mazes',
     'nav-solver': 'Solver',
