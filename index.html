@@ -94,15 +94,60 @@
   }
   </script>
 
-  <!-- DefinedTerm -->
+  <!-- DefinedTerm EN -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "DefinedTerm",
-    "@id": "https://maze-creator.com#defined-term",
-    "name": [{"@language": "en", "@value": "Maze Generator"}, {"@language": "fr", "@value": "Générateur de labyrinthe"}],
+    "@id": "https://maze-creator.com#defined-term-en",
+    "name": "Maze Generator",
+    "description": "A maze generator is a tool that creates random mazes with adjustable complexity for puzzles, games, and educational activities.",
     "inDefinedTermSet": "https://maze-creator.com",
-    "description": [{"@language": "en", "@value": "A free online tool to generate random mazes of various sizes and difficulty levels."}, {"@language": "fr", "@value": "Un outil en ligne gratuit pour générer des labyrinthes aléatoires de différentes tailles et niveaux de difficulté."}]
+    "termCode": "puzzle-tool",
+    "category": {
+      "@type": "DefinedTermSet",
+      "name": "Puzzles"
+    }
+  }
+  </script>
+
+  <!-- DefinedTerm FR -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "@id": "https://maze-creator.com#defined-term-fr",
+    "name": "Générateur de Labyrinthe",
+    "description": "Un générateur de labyrinthe crée des labyrinthes aléatoires avec une complexité ajustable.",
+    "inDefinedTermSet": "https://maze-creator.com",
+    "termCode": "outil-puzzle",
+    "category": {
+      "@type": "DefinedTermSet",
+      "name": "Puzzles"
+    }
+  }
+  </script>
+
+  <!-- Organization -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Organization",
+    "@id": "https://maze-creator.com#organization",
+    "name": "Conan Holding",
+    "url": "https://conan-nexus.com"
+  }
+  </script>
+
+  <!-- WebSite -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "WebSite",
+    "@id": "https://maze-creator.com#website",
+    "url": "https://maze-creator.com",
+    "name": "Maze Generator — Online Maze Creator",
+    "description": "Free online maze generator. Create random mazes with adjustable complexity."
   }
   </script>
 </head>
