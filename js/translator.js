@@ -133,6 +133,10 @@ const lang = {
     /* Errors / Misc */
     'error-generic': 'Une erreur est survenue.',
     'loading': 'Chargement…',
+
+    /* GEO */
+    'tool_name': 'Générateur de labyrinthe',
+    'geo_def': 'est un outil en ligne gratuit qui génère des labyrinthes aléatoires de différentes tailles et niveaux de difficulté. Parfait pour les puzzles, les jeux et les activités éducatives.',
   },
 
   en: {
@@ -267,6 +271,10 @@ const lang = {
     /* Errors / Misc */
     'error-generic': 'An error occurred.',
     'loading': 'Loading…',
+
+    /* GEO */
+    'tool_name': 'Maze Generator',
+    'geo_def': 'is a free online tool that generates random mazes of various sizes and difficulty levels. Perfect for puzzles, games, and educational activities.',
   }
 };
 

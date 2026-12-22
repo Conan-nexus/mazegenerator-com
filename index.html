@@ -27,14 +27,27 @@
   <link rel="stylesheet" href="/css/style.css">
   <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌀</text></svg>">
 
-  <!-- Schema.org HowTo + FAQ -->
+  <!-- Schema.org WebApplication + HowTo + FAQ -->
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
-    "@type": "WebPage",
+    "@type": ["WebApplication", "SoftwareApplication"],
     "name": "Maze Generator — Free Online Maze Generator",
     "description": "Generate unlimited mazes online — free, no signup. Choose size, difficulty, and shape. Export as PNG, print, or solve instantly.",
     "url": "https://maze-creator.com",
+    "author": {
+      "@type": "Organization",
+      "name": "Conan Holding",
+      "url": "https://conanholding.com"
+    },
+    "offers": {
+      "@type": "Offer",
+      "price": "0",
+      "priceCurrency": "USD"
+    },
+    "applicationCategory": "Utilities",
+    "operatingSystem": "All",
+    "browserRequirements": "Requires JavaScript",
     "mainEntity": [
       {
         "@type": "HowTo",
@@ -78,6 +91,18 @@
         ]
       }
     ]
+  }
+  </script>
+
+  <!-- DefinedTerm -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "DefinedTerm",
+    "@id": "https://maze-creator.com#defined-term",
+    "name": [{"@language": "en", "@value": "Maze Generator"}, {"@language": "fr", "@value": "Générateur de labyrinthe"}],
+    "inDefinedTermSet": "https://maze-creator.com",
+    "description": [{"@language": "en", "@value": "A free online tool to generate random mazes of various sizes and difficulty levels."}, {"@language": "fr", "@value": "Un outil en ligne gratuit pour générer des labyrinthes aléatoires de différentes tailles et niveaux de difficulté."}]
   }
   </script>
 </head>
@@ -166,6 +191,11 @@
     <div class="ad-placeholder">
       <!-- Google AdSense - insérer le code ici -->
       <span data-i18n="ad-label">Advertisement</span>
+    </div>
+
+    <!-- GEO Definition paragraph -->
+    <div class="card" style="margin-bottom:1rem;">
+      <p style="font-size:0.95rem;color:#666;margin:0;line-height:1.6;"><strong data-i18n="tool_name">Maze Generator</strong> <span data-i18n="geo_def">is a free online tool that generates random mazes of various sizes and difficulty levels. Perfect for puzzles, games, and educational activities.</span></p>
     </div>
 
     <!-- How-to Section -->

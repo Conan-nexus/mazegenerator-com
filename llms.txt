@@ -1,0 +1,45 @@
+# Maze Generator — Free Online Maze Creator & Solver
+
+> A free online tool to generate, solve, and print mazes of any size and difficulty. No signup required.
+
+## Site Structure
+
+### Home Page
+- **URL**: https://maze-creator.com/
+- **Description**: Generate random mazes from 5x5 to 50x50 with adjustable difficulty (Easy, Medium, Hard). Export as PNG, show solution paths. Includes maze counter functionality.
+- **Features**: Maze generation, solution display, PNG export, difficulty selection
+
+### Tools
+- **Printable Mazes**: https://maze-creator.com/tools/printable-mazes
+- **Maze Solver**: https://maze-creator.com/tools/maze-solver
+
+### Guides
+- **Maze Generator Guide**: https://maze-creator.com/guide/maze-generator-guide
+
+### Blog
+- **Blog Home**: https://maze-creator.com/blog/
+
+### Legal
+- **Privacy Policy**: https://maze-creator.com/legal/privacy
+- **Terms of Service**: https://maze-creator.com/legal/terms
+- **Mentions Légales**: https://maze-creator.com/legal/mentions-legales
+
+## Key Features
+- Generate mazes from 5×5 up to 50×50
+- Three difficulty levels: Easy, Medium, Hard
+- Show/hide solution paths
+- Export mazes as PNG images
+- Printable maze collections
+- Maze solver (upload image to find solution)
+- 100% free, no signup required
+
+## Related Tools
+- Pseudo Generator: https://pseudo-generator.com
+- Deadline Calculator: https://deadline-calculator.com
+- BPM Counter: https://tap-tempo.net
+- Actual Ruler: https://actual-ruler.com
+- Font Picker: https://font-picker.com
+- Password Check: https://check-my-password.com
+- Color Palette: https://color-palette.net
+- Cover Letter Generator: https://cover-letter-generator.com
+- Copy My Emoji: https://copymyemoji.com
